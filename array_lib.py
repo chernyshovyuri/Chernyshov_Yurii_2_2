@@ -190,6 +190,18 @@ def diff_arrays(arr1: list, arr2: list) -> list | None:
     return arr_diff
 
 
+def prod_arrays(arr1: list, arr2: list) -> list | None:
+
+    if not len(arr1) and not len(arr2):
+        return None
+
+    arr_prod = []
+
+    for i in range(len(arr1)):
+        arr_prod.append(arr1[i] * arr2[i])
+
+    return arr_prod
+
 
 
 
