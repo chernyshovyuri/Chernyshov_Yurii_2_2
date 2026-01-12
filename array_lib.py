@@ -203,6 +203,27 @@ def prod_arrays(arr1: list, arr2: list) -> list | None:
     return arr_prod
 
 
+def compare_arrays(arr1: list, arr2: list) -> list | bool:
+
+    if not len(arr1) or not len(arr2) or len(arr1) != len(arr2):
+        return False
+
+
+    rezult1 = []
+
+    for i in range(len(arr1)):
+        if arr1[i] > arr2[i]:
+            rezult1.append(arr1[i])
+            return True
+
+
+
+
+
+
+
+
+
 
 
 
