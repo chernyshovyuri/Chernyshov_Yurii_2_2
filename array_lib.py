@@ -210,10 +210,16 @@ def compare_arrays(arr1: list, arr2: list) -> list | bool:
 
 
     rezult1 = []
+    rezult2 = []
 
     for i in range(len(arr1)):
         if arr1[i] > arr2[i]:
             rezult1.append(arr1[i])
+            return True
+
+    for i in range(len(arr1)):
+        if arr1[i] < arr2[i]:
+            rezult2.append(arr1[i])
             return True
 
 
