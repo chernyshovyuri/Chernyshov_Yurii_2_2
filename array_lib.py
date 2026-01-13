@@ -156,7 +156,7 @@ def summ(a: int, b: int) -> int | None:
 
 def kara(c: int, a: int) -> int | None:
 
-    if a == 0 or b == 0:
+    if a == 0 or c == 0:
         return None
 
     b = a * c
