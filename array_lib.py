@@ -163,3 +163,73 @@ def kara(c: int, a: int) -> int | None:
 
     return c
 
+
+def summ_arrays(arr1: list, arr2: list) -> list | None:
+
+    if not len(arr1) and not len(arr2):
+        return None
+
+    arr_summ = []
+
+    for i in range(len(arr1)):
+        arr_summ.append(arr1[i] + arr2[i])
+
+    return arr_summ
+
+
+def diff_arrays(arr1: list, arr2: list) -> list | None:
+
+    if not len(arr1) and not len(arr2):
+        return None
+
+    arr_diff = []
+
+    for i in range(len(arr1)):
+        arr_diff.append(arr1[i] - arr2[i])
+
+    return arr_diff
+
+
+def prod_arrays(arr1: list, arr2: list) -> list | None:
+
+    if not len(arr1) and not len(arr2):
+        return None
+
+    arr_prod = []
+
+    for i in range(len(arr1)):
+        arr_prod.append(arr1[i] * arr2[i])
+
+    return arr_prod
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
