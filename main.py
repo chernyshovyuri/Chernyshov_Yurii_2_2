@@ -31,3 +31,6 @@ print()
 
 print(f"rezult = {rezult}", end=" ")
 
+
+
+
