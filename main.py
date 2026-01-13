@@ -23,11 +23,18 @@ for i in range(len(array2)):
 print()
 
 
+rezult = arr.compare_arrays(array, array2)
+log.logger(arr.compare_arrays)
 
-rezult = arr.prod_arrays(array, array2)
-log.logger(arr.prod_arrays)
 
-print()
+if rezult is False:
+    print("Массивы пустые или не равны")
 
-print(f"rezult = {rezult}", end=" ")
+else:
+    rez1, rez2, rez3 = rezult
 
+
+
+print("Есть элементы больше =", "Да" if rez1 else "Нет")
+print("Есть элементы меньше =", "Да" if rez2 else "Нет")
+print("Есть элементы равные =", "Да" if rez3 else "Нет")
